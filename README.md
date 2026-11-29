@@ -90,6 +90,10 @@ The texts themselves are **not** part of this dataset — only counts.
 <https://creativecommons.org/licenses/by/4.0/legalcode>). Free to use, share and adapt with attribution:
 “PaydaDosh Ingush frequency dictionary, version 2026.11, https://paydadosh.ru”.
 
+Copyright (c) 2026 PaydaDosh (https://paydadosh.ru); the full licence text is in `LICENSE`. The dataset contains
+word lists and counts only: the texts of the PaydaDosh corpus are not included and remain the property of their
+authors and publishers.
+
 ## How to cite
 
 See `CITATION.cff`, or:
